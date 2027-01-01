@@ -1,0 +1,6 @@
+{
+  "name": "CITY CLINIC + CITYRX PHARMACY",
+  "description": "Complete professional healthcare platform featuring City Clinic doctor appointments and CityRX Pharmacy online store, prescription uploads, delivery tracking, Tamil/English support, and comprehensive role-based dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
